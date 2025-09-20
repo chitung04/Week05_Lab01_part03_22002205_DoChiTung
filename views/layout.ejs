@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>
+        <%- typeof title !== "undefined" ? title : "My Store" %>
+    </title>
+
+    <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body>
+    <%- include("partials/header") %>
+
+        <main>
+            <%- body %>
+                <!-- express-ejs-layouts sẽ render nội dung view vào đây -->
+        </main>
+
+        <%- include("partials/footer") %>
+</body>
+
+</html>
